@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learning-career-intelligence-os.local/schemas/cycle.schema.json",
+  "title": "90DayCycle",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "bracket",
+    "start_date",
+    "end_date",
+    "cycle_thesis",
+    "capability_target",
+    "proof_target",
+    "learning_target",
+    "bottleneck_target"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "bracket": {
+      "type": "string",
+      "enum": [
+        "Strategy / Management Consulting",
+        "Broad Understanding / Classical Education",
+        "Data",
+        "Technology / AI Engineering"
+      ]
+    },
+    "start_date": { "type": "string", "format": "date" },
+    "end_date": { "type": "string", "format": "date" },
+    "cycle_thesis": { "type": "string" },
+    "capability_target": { "type": "string" },
+    "proof_target": { "type": "array", "items": { "type": "string" } },
+    "learning_target": { "type": "array", "items": { "type": "string" } },
+    "work_integration_target": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "retrieval_target": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "bottleneck_target": { "type": "string" },
+    "external_signaling_target": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "baseline_maintenance": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "cadence": { "type": "string" }
+        },
+        "required": ["cadence"],
+        "additionalProperties": false
+      },
+      "default": {}
+    },
+    "weekly_review_questions": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "end_review": { "type": "string", "default": "" },
+    "success_signals": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "linked_competencies": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "operating_notes": { "type": "array", "items": { "type": "string" }, "default": [] }
+  }
+}

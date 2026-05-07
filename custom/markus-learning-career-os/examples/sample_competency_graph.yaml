@@ -1,0 +1,73 @@
+competencies:
+  - id: comp-ifrs9-ecl-production-pipeline
+    title: "Production-grade IFRS 9/ECL analytics pipeline"
+    domain: "Financial services data"
+    current_level: 5
+    target_level: 5
+    description: >
+      Ability to design, deliver, and operate a reproducible credit-risk
+      analytics pipeline in a regulated banking environment.
+    evidence_required:
+      - "Passed external model assessment"
+      - "Runs monthly without manual intervention"
+      - "Integrated PD/LGD/EAD, staging logic, macro scenarios, and final ECL"
+    linked_evidence_artifacts:
+      - evidence-ifrs9-ecl-cv-bullet
+      - evidence-ifrs9-ecl-interview-story
+
+  - id: comp-regulated-rag-architecture
+    title: "Regulated financial-services RAG architecture"
+    domain: "AI engineering"
+    current_level: 2
+    target_level: 4
+    description: >
+      Ability to explain and design RAG systems for regulated environments,
+      including data lineage, access control, evaluation, observability,
+      governance, and stakeholder tradeoffs.
+    evidence_required:
+      - "Architecture diagram"
+      - "Technical decision record"
+      - "Scenario-based stakeholder explanation"
+    linked_knowledge_nodes:
+      - kn-rag-mechanisms
+      - kn-model-risk-ai-governance
+
+  - id: comp-executive-ai-translation
+    title: "Executive translation of AI/data tradeoffs"
+    domain: "Strategy and communication"
+    current_level: 4
+    target_level: 5
+    description: >
+      Ability to convert complex data and AI architecture decisions into
+      business implications, risk tradeoffs, and executive decisions.
+    evidence_required:
+      - "Executive memo or deck"
+      - "Interview story"
+      - "Stakeholder-facing decision narrative"
+
+  - id: comp-semantic-layer-governance
+    title: "Semantic layer and governed metrics design"
+    domain: "Data architecture"
+    current_level: 2
+    target_level: 4
+    description: >
+      Ability to define governed metrics, semantic models, ownership boundaries,
+      and decision-ready analytics layers.
+    evidence_required:
+      - "Sample semantic model"
+      - "Governance checklist"
+      - "Explanation of metric ownership and change control"
+
+evidence_artifacts:
+  - id: evidence-ifrs9-ecl-cv-bullet
+    title: "IFRS 9/ECL production pipeline CV bullet"
+    type: "cv_bullet"
+    public_private_status: "sanitized"
+    description: "Career-facing proof of regulated analytics delivery."
+
+  - id: evidence-ifrs9-ecl-interview-story
+    title: "IFRS 9/ECL end-to-end delivery STAR story"
+    type: "interview_story"
+    public_private_status: "private"
+    description: "Structured story for interviews and consulting-style credibility."
+

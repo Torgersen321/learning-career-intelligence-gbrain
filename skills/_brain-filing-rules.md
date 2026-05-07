@@ -41,6 +41,24 @@ If you find yourself wanting `media/<format>/` for raw ingest, that is still
 the anti-pattern in the table above. The exception is narrow: synthesized,
 one-of-one, sui generis to a single source.
 
+## Local overlay exception: Markus Learning & Career OS
+
+The `custom/markus-learning-career-os/` directory is a fork-local overlay for
+Markus-specific learning and career-compounding material. It exists to keep
+personal OS docs, schemas, examples, raw research, and workflow skills separate
+from upstream GBrain core.
+
+Use this directory for:
+- Learning & Career Intelligence OS docs
+- 90-day cycle examples
+- Competency, retrieval, and evidence schemas
+- Raw Gemini research outputs and synthesis docs
+- Markus-specific operating-system skill material
+
+Do not move generic GBrain runtime behavior into this overlay. Do not move
+Markus-specific behavior into upstream core directories unless it has become a
+general-purpose GBrain feature.
+
 ## What `sources/` Is Actually For
 
 `sources/` is ONLY for:

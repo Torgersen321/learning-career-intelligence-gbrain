@@ -122,6 +122,12 @@
       "directory": "media/articles/",
       "examples": ["personalized article reads", "long-form content tailored to reader"],
       "description": "Same sanctioned exception as media/books/. One-of-one synthesis output of an article personalized for the reader. Distinct from raw article ingest, which goes to the article's primary-subject directory."
+    },
+    {
+      "kind": "learning-career-os",
+      "directory": "custom/markus-learning-career-os/",
+      "examples": ["90-day cycles", "competency models", "retrieval workflows", "career evidence research"],
+      "description": "Markus-specific overlay for the Learning & Career Intelligence OS. Use for docs, schemas, examples, raw research, and OS-specific skills that should stay out of upstream GBrain core."
     }
   ],
   "sources_dir": {

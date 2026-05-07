@@ -48,6 +48,7 @@ This is the dispatcher. Skills are the implementation. **Read the skill file bef
 
 | Trigger | Skill |
 |---------|-------|
+| Learning/career OS, 90-day cycles, competency review, retrieval design, evidence extraction, study workflow | `skills/markus-learning-career-os/SKILL.md` |
 | Task add/remove/complete/defer/review | `skills/daily-task-manager/SKILL.md` |
 | Morning prep, meeting context, day planning | `skills/daily-task-prep/SKILL.md` |
 | Daily briefing, "what's happening today" | `skills/briefing/SKILL.md` |

@@ -1,0 +1,76 @@
+id: cycle-2026-q2-financial-services-data-ai
+title: "Financial-Services Data + AI Systems"
+bracket: "Data"
+start_date: "2026-05-06"
+end_date: "2026-08-03"
+cycle_thesis: >
+  Markus's next career step depends on turning existing regulated analytics
+  delivery proof into explicit, externally legible competence in modern
+  financial-services data and AI systems. This cycle connects data architecture,
+  governance, AI system design, and executive translation into one proof-building
+  operating loop.
+capability_target: >
+  By the end of the cycle, Markus can design, explain, and defend an end-to-end
+  governed data + AI architecture for a financial-services use case, including
+  data foundations, semantic modeling, retrieval or AI components, evaluation,
+  observability, governance, and business tradeoffs.
+proof_target:
+  - "Portfolio-safe architecture diagram for a governed financial-services AI use case"
+  - "Technical decision record covering data, AI, governance, evaluation, and observability tradeoffs"
+  - "Sanitized case study connecting IFRS 9/ECL delivery proof to modern AI/data systems"
+  - "One public article seed or private memo on production-grade AI in banking"
+learning_target:
+  - "Lakehouse and medallion architecture as governed analytical foundations"
+  - "Semantic layer and governed metrics design"
+  - "RAG and retrieval-augmented workflows in regulated environments"
+  - "Evaluation and observability for AI systems"
+  - "Model risk, auditability, access control, and stakeholder translation"
+work_integration_target:
+  - "Use interviews or stakeholder conversations to test the architecture explanation"
+  - "Translate the IFRS 9/ECL proof point into a reusable delivery narrative"
+  - "Turn one real work task or interview preparation sprint into a structured learning loop"
+retrieval_target:
+  - "Explain why production-grade AI in banking starts with governed data systems"
+  - "Compare a governed analytics pipeline with a governed RAG or AI workflow"
+  - "Explain evaluation, observability, and access-control tradeoffs to an executive stakeholder"
+  - "Rehearse a 90-second STAR story for regulated analytics delivery"
+bottleneck_target: >
+  The primary bottleneck is not more consumption. It is converting implicit
+  delivery competence into explicit proof: diagrams, decision records, interview
+  stories, portfolio-safe artifacts, and reusable stakeholder explanations.
+external_signaling_target:
+  - "One sanitized article or memo seed on production-grade AI in banking"
+  - "One portfolio artifact that demonstrates architecture judgment without exposing confidential details"
+baseline_maintenance:
+  Strategy / Management Consulting:
+    cadence: "One case, executive memo, or assertive recommendation drill every two weeks"
+  Broad Understanding / Classical Education:
+    cadence: "Two explanation kernels per month from current reading, focused on transfer to judgment"
+  Technology / AI Engineering:
+    cadence: "One small technical experiment per month tied to the architecture proof target"
+weekly_review_questions:
+  - "What artifact moved this week?"
+  - "Which competency changed level, and what evidence supports that?"
+  - "What did this week's work prove?"
+  - "What should become retrieval only after encoding?"
+  - "What should become CV, portfolio, interview, or public evidence?"
+  - "What is the next smallest artifact that makes the cycle more real?"
+end_review: >
+  Review shipped proof artifacts, competency level changes, retrieval items,
+  evidence candidates, public/private boundaries, remaining bottlenecks, and the
+  next cycle focus.
+success_signals:
+  - "Markus can explain one governed financial-services AI architecture without notes"
+  - "At least three competencies have evidence-linked level assessments"
+  - "At least one portfolio-safe artifact exists"
+  - "At least one interview story and one CV bullet candidate are improved"
+  - "Retrieval items protect explanations and transfer, not isolated trivia"
+linked_competencies:
+  - comp-ifrs9-ecl-production-pipeline
+  - comp-regulated-rag-architecture
+  - comp-executive-ai-translation
+  - comp-semantic-layer-governance
+operating_notes:
+  - "This cycle is a pre-Gemini operating draft and should be revised after `docs/12_research_output_synthesis.md` is filled."
+  - "Do not add app code, dashboards, or integrations during this cycle-design phase."
+

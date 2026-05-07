@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learning-career-intelligence-os.local/schemas/knowledge_node.schema.json",
+  "title": "KnowledgeNode",
+  "type": "object",
+  "required": ["id", "title", "type", "domain", "explanation"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "type": {
+      "type": "string",
+      "enum": ["concept", "principle", "source", "note", "question", "explanation", "concept_map", "reflection"]
+    },
+    "domain": { "type": "string" },
+    "explanation": { "type": "string" },
+    "key_principles": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "boundary_conditions": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "connections": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "sources": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "volatility": { "type": "string", "enum": ["low", "medium", "high"], "default": "medium" },
+    "revalidation_date": { "type": "string", "format": "date" }
+  }
+}
+

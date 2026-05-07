@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learning-career-intelligence-os.local/schemas/retrieval_item.schema.json",
+  "title": "RetrievalItem",
+  "type": "object",
+  "required": ["id", "type", "front", "back", "depth"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "type": {
+      "type": "string",
+      "enum": [
+        "concept_recall",
+        "mechanism_explanation",
+        "compare_contrast",
+        "boundary_condition",
+        "scenario_application",
+        "transfer_prompt",
+        "interview_answer_rehearsal",
+        "architecture_tradeoff",
+        "stakeholder_explanation",
+        "vendor_specific_detail",
+        "deprecated_revalidation"
+      ]
+    },
+    "front": { "type": "string" },
+    "back": { "type": "string" },
+    "depth": { "type": "string", "enum": ["surface", "mechanism", "application", "transfer"] },
+    "linked_knowledge_node": { "type": "string", "default": "" },
+    "linked_competency": { "type": "string", "default": "" },
+    "linked_evidence": { "type": "string", "default": "" },
+    "review_schedule": { "type": "string", "default": "" },
+    "source": { "type": "string", "default": "" },
+    "volatility": { "type": "string", "enum": ["low", "medium", "high"], "default": "medium" },
+    "revalidation_needed": { "type": "boolean", "default": false }
+  }
+}
+

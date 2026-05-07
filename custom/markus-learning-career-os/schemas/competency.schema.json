@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learning-career-intelligence-os.local/schemas/competency.schema.json",
+  "title": "Competency",
+  "type": "object",
+  "required": ["id", "title", "domain", "description", "current_level", "target_level", "evidence_required"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "domain": { "type": "string" },
+    "description": { "type": "string" },
+    "current_level": { "type": "integer", "minimum": 0, "maximum": 5 },
+    "target_level": { "type": "integer", "minimum": 0, "maximum": 5 },
+    "evidence_required": { "type": "array", "items": { "type": "string" } },
+    "linked_knowledge_nodes": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "linked_work_tasks": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "linked_retrieval_items": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "linked_evidence_artifacts": { "type": "array", "items": { "type": "string" }, "default": [] }
+  }
+}
+

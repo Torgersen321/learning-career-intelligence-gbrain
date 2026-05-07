@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learning-career-intelligence-os.local/schemas/work_task.schema.json",
+  "title": "WorkTask",
+  "type": "object",
+  "required": ["id", "title", "context", "deadline", "required_output", "learning_opportunity"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "context": { "type": "string" },
+    "deadline": { "type": "string", "format": "date" },
+    "stakeholder": { "type": "string", "default": "" },
+    "required_output": { "type": "string" },
+    "learning_opportunity": { "type": "string" },
+    "linked_competencies": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "urgency": { "type": "integer", "minimum": 0, "maximum": 3, "default": 0 },
+    "strategic_value": { "type": "integer", "minimum": 0, "maximum": 3, "default": 0 },
+    "learning_value": { "type": "integer", "minimum": 0, "maximum": 3, "default": 0 },
+    "evidence_potential": { "type": "integer", "minimum": 0, "maximum": 3, "default": 0 }
+  }
+}
+

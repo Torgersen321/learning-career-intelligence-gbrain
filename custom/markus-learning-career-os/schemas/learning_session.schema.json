@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learning-career-intelligence-os.local/schemas/learning_session.schema.json",
+  "title": "LearningSession",
+  "type": "object",
+  "required": ["id", "date", "mode", "topic", "prompt", "output_artifacts", "reflection"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "date": { "type": "string", "format": "date" },
+    "mode": {
+      "type": "string",
+      "enum": ["explain", "apply", "transfer", "critique", "repair", "rehearse", "reflect"]
+    },
+    "topic": { "type": "string" },
+    "cycle_id": { "type": "string", "default": "" },
+    "work_task_id": { "type": "string", "default": "" },
+    "competency_id": { "type": "string", "default": "" },
+    "prompt": { "type": "string" },
+    "user_explanation": { "type": "string", "default": "" },
+    "ai_pushback": { "type": "string", "default": "" },
+    "weakest_dimension": { "type": "string", "default": "" },
+    "output_artifacts": { "type": "array", "items": { "type": "string" } },
+    "retrieval_items_created": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "evidence_candidates": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "reflection": { "type": "string" }
+  }
+}
+

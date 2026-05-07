@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learning-career-intelligence-os.local/schemas/evidence.schema.json",
+  "title": "EvidenceArtifact",
+  "type": "object",
+  "required": ["id", "title", "type", "description", "public_private_status"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "type": {
+      "type": "string",
+      "enum": [
+        "cv_bullet",
+        "interview_story",
+        "portfolio_project",
+        "architecture_diagram",
+        "public_article",
+        "case_study",
+        "technical_decision_record",
+        "speaking_idea",
+        "reusable_framework",
+        "work_deliverable"
+      ]
+    },
+    "description": { "type": "string" },
+    "linked_goal": { "type": "string", "default": "" },
+    "linked_cycle": { "type": "string", "default": "" },
+    "linked_competencies": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "source_work_task": { "type": "string", "default": "" },
+    "public_private_status": {
+      "type": "string",
+      "enum": ["private", "sanitized", "internal", "public"]
+    },
+    "cv_bullet_candidate": { "type": "string", "default": "" },
+    "interview_story_candidate": { "type": "string", "default": "" },
+    "portfolio_candidate": { "type": "string", "default": "" },
+    "confidentiality_notes": { "type": "string", "default": "" }
+  }
+}
+

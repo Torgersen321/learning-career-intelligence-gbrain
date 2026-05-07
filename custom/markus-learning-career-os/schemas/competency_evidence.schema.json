@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learning-career-intelligence-os.local/schemas/competency_evidence.schema.json",
+  "title": "CompetencyEvidence",
+  "type": "object",
+  "required": ["id", "competency_id", "evidence_type", "title", "description", "date", "confidence", "visibility"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "competency_id": { "type": "string" },
+    "evidence_type": {
+      "type": "string",
+      "enum": [
+        "work_deliverable",
+        "project_shipped",
+        "architecture_diagram",
+        "code_repo",
+        "public_article",
+        "presentation",
+        "cv_bullet",
+        "interview_story",
+        "certification",
+        "framework",
+        "explanation",
+        "practice_output"
+      ]
+    },
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "artifact_link": { "type": "string", "default": "" },
+    "date": { "type": "string", "format": "date" },
+    "confidence": { "type": "integer", "minimum": 0, "maximum": 3 },
+    "visibility": {
+      "type": "string",
+      "enum": ["private", "sanitized", "internal", "public"]
+    },
+    "confidentiality_level": {
+      "type": "string",
+      "enum": ["none", "low", "medium", "high"],
+      "default": "medium"
+    },
+    "notes": { "type": "string", "default": "" }
+  }
+}
+

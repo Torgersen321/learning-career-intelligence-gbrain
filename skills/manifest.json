@@ -198,6 +198,11 @@
       "name": "voice-note-ingest",
       "path": "voice-note-ingest/SKILL.md",
       "description": "Ingest voice notes with exact-phrasing preservation (never paraphrased); routes content based on a decision tree across originals/concepts/people/companies/ideas/personal/voice-notes."
+    },
+    {
+      "name": "markus-learning-career-os",
+      "path": "markus-learning-career-os/SKILL.md",
+      "description": "Operate Markus's Learning & Career Intelligence OS on top of GBrain for 90-day cycles, competency review, retrieval design, evidence extraction, and study workflow."
     }
   ],
   "dependencies": {

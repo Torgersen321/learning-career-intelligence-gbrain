@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learning-career-intelligence-os.local/schemas/goal.schema.json",
+  "title": "Goal",
+  "type": "object",
+  "required": ["id", "title", "horizon", "description", "success_signals"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "horizon": {
+      "type": "string",
+      "enum": ["90_day", "12_month", "18_month", "multi_year", "ongoing"]
+    },
+    "description": { "type": "string" },
+    "success_signals": { "type": "array", "items": { "type": "string" } },
+    "linked_cycles": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "linked_competencies": { "type": "array", "items": { "type": "string" }, "default": [] },
+    "linked_evidence": { "type": "array", "items": { "type": "string" }, "default": [] }
+  }
+}
+

@@ -1,0 +1,56 @@
+id: cycle-2026-q2-data-ai-systems
+title: "Data Science Extended Into AI / End-to-End Data + AI Systems"
+bracket: "Data"
+start_date: "2026-05-06"
+end_date: "2026-08-03"
+cycle_thesis: >
+  Markus's financial-services AI positioning depends on being able to connect
+  data architecture, governed analytics, and AI system delivery into one
+  end-to-end story. This cycle converts existing banking analytics proof into
+  visible competence in modern data + AI systems.
+capability_target: >
+  Design and explain an end-to-end regulated data + AI architecture for a
+  financial-services use case, including data modeling, governance, evaluation,
+  observability, and stakeholder tradeoffs.
+proof_target:
+  - "Architecture diagram for a governed financial-services AI use case"
+  - "Technical decision record explaining architecture tradeoffs"
+  - "Portfolio-safe case study derived from prior IFRS 9/ECL experience"
+learning_target:
+  - "Lakehouse / medallion architecture"
+  - "Semantic layers and governed metrics"
+  - "RAG architecture in regulated environments"
+  - "Evaluation and observability for AI systems"
+  - "Model risk, governance, and stakeholder translation"
+work_integration_target:
+  - "Use current work or interview prep as test cases for architecture explanations"
+  - "Translate technical decisions into executive-readable tradeoffs"
+retrieval_target:
+  - "Architecture tradeoff prompts"
+  - "Stakeholder explanation prompts"
+  - "Scenario cards for regulated AI design choices"
+bottleneck_target: >
+  Convert existing implicit delivery competence into explicit, reusable,
+  externally legible proof.
+external_signaling_target:
+  - "One public or semi-public article seed on production-grade AI in banking"
+  - "One portfolio artifact that does not disclose confidential details"
+baseline_maintenance:
+  strategy_management_consulting:
+    cadence: "1 case or executive memo drill every 2 weeks"
+  broad_understanding_classical_education:
+    cadence: "2 explanation kernels per month from current reading"
+  technology_ai_engineering:
+    cadence: "1 small technical experiment per month tied to the architecture"
+weekly_review_questions:
+  - "What artifact moved this week?"
+  - "Which competency level changed?"
+  - "What did this prove?"
+  - "What should become retrieval?"
+  - "What should be public, private, or sanitized?"
+success_signals:
+  - "Can explain the architecture to both technical and executive audiences"
+  - "Can point to at least one portfolio-safe artifact"
+  - "Can distinguish durable principles from vendor-specific details"
+  - "Can map work outputs to competency evidence"
+
